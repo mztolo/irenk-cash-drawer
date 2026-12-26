@@ -27,7 +27,7 @@ jobs:
         run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
 
       - name: Extract project
-        run: unzip -o IRENK_CASH_DRAWER_Satu_Tombol_Android16.zip
+        run: unzip -o IRENK_CASH_DRAWER_Fix_Bluetooth_Android16.zip
 
       - name: Build APK
         run: |
